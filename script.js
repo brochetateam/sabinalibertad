@@ -358,6 +358,10 @@
   /* ==========================================
      9. PIXEL ART EASTER EGGS
      ========================================== */
+  var pixelEnabled = window.innerWidth > 768; // AJUSTE: false para desactivar en todo, cambiar 768 para otro breakpoint
+  if (!pixelEnabled) {
+    document.getElementById('pixel-canvas').style.display = 'none';
+  }
   var pixelCanvas = document.getElementById('pixel-canvas');
   var ctx = pixelCanvas.getContext('2d');
   var particles = [];
@@ -451,7 +455,7 @@
         vx: Math.cos(angle) * speed,
         vy: Math.sin(angle) * speed - 1,
         life: 1,
-        decay: 0.008 + Math.random() * 0.015,
+        decay: 0.025 + Math.random() * 0.025, // AJUSTE: valor mas alto = particulas se desvanecen mas rapido
         size: 2 + Math.random() * 4,
         color: colors[Math.floor(Math.random() * colors.length)]
       });
@@ -500,10 +504,10 @@
   // Also trigger pixel easter egg on double-click anywhere
   document.addEventListener('dblclick', function (e) {
     pixelCanvas.classList.add('active');
-    createPixelExplosion(e.clientX, e.clientY, 30);
+    createPixelExplosion(e.clientX, e.clientY, 15);      // AJUSTE: numero de particulas (30 = mas, 15 = menos)
     setTimeout(function () {
       pixelCanvas.classList.remove('active');
-    }, 2000);
+    }, 1200);                                             // AJUSTE: duracion en ms (2000 = mas largo, 1200 = mas corto)
   });
 
   // Pixel canvas animation loop
@@ -512,14 +516,14 @@
     frameCount++;
 
     // Spawn particles near mouse if active
-    if (pixelActive && Math.random() > 0.5) {
+    if (pixelActive && Math.random() > 0.7) {             // AJUSTE: 0.5 = mas frecuente, 0.7 = menos frecuente
       var spriteType = Math.floor(Math.random() * 3);
-      drawPixelSprite(pixelMouseX, pixelMouseY, 20 + Math.random() * 16, spriteType);
-      if (Math.random() > 0.7) {
+      drawPixelSprite(pixelMouseX, pixelMouseY, 16 + Math.random() * 12, spriteType);
+      if (Math.random() > 0.8) {                         // AJUSTE: 0.7 = mas explosiones, 0.8 = menos
         createPixelExplosion(
           pixelMouseX + (Math.random() - 0.5) * 20,
           pixelMouseY + (Math.random() - 0.5) * 20,
-          3 + Math.floor(Math.random() * 5)
+          2 + Math.floor(Math.random() * 3)              // AJUSTE: particulas por explosion (antes 3-7, ahora 2-4)
         );
       }
     }
