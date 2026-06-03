@@ -1,131 +1,286 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sabina Libertad · Game Artist & Illustrator</title>
-    <meta name="description" content="Portfolio of Sabina Libertad — game artist and illustrator crafting tangible worlds from the impalpable.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/main.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sabina Libertad — Game Artist & Illustrator</title>
+<meta name="description" content="Portfolio of Sabina Libertad, Game Artist & Illustrator. Fantasy art, pixel art, concept art, and traditional illustration.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <canvas id="noise" aria-hidden="true"></canvas>
-    <div id="pixel-particles" aria-hidden="true"></div>
-    <header class="site-header">
-        <div class="logo"><a href="#top">SL</a><span class="logo-dot">¶</span></div>
-        <nav class="nav">
-            <a href="#about">About</a>
-            <a href="#works">Works</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
-    <main id="top">
-        <section class="hero">
-            <p class="hero-label">// GAME ARTIST & ILLUSTRATOR</p>
-            <h1 class="hero-title">
-                <span class="hero-line" data-delay="0">SABINA</span>
-                <span class="hero-line accent" data-delay="1">LIBERTAD</span>
-                <span class="hero-line" data-delay="2">MANGIAVACCHI</span>
-            </h1>
-            <p class="hero-sub">
-                <span class="glitch" data-text="Volviendo palpable lo impalpable.">Volviendo palpable lo impalpable.</span>
-            </p>
-            <div class="scroll-prompt" aria-hidden="true">▼</div>
-        </section>
-        <section id="about" class="about">
-            <div class="section-heading">
-                <h2>About<span class="accent">.</span></h2>
-                <span class="section-label">01</span>
-            </div>
-            <div class="about-body">
-                <p>Ilustradora y diseñadora gráfica nacida en <strong>Quito, Ecuador</strong> y radicada en <strong>Mendoza</strong> desde 1998. Desde 2014, también en <strong>Barcelona</strong>.</p>
-                <p>Su pasión la ha llevado a trabajar en proyectos de videojuegos y editorial, publicando en revistas como <em>Preludio 14</em>. Con sus ilustraciones intenta traer al mundo físico los seres y personajes de los mundos imaginarios.</p>
-                <p>Actualmente trabaja con técnicas digitales e ilustración multimedial.</p>
-                <ul class="skill-pills">
-                    <li>Pixel Art</li>
-                    <li>2D Game Art</li>
-                    <li>Unity Pipelines</li>
-                    <li>Fantasy Illustration</li>
-                    <li>Editorial Art</li>
-                </ul>
-            </div>
-        </section>
-        <section id="works" class="works">
-            <div class="section-heading">
-                <h2>Works<span class="accent">.</span></h2>
-                <span class="section-label">02</span>
-            </div>
-            <div class="works-grid">
-                <article class="work-card" tabindex="0">
-                    <span class="card-index">01</span>
-                    <div class="card-body">
-                        <h3>Fantasy Art Illustrations</h3>
-                        <p>Serie de piezas personales en técnica digital y ambientación fantástica.</p>
-                        <a class="cta" href="https://www.behance.net/sabinalibertad" target="_blank" rel="noopener">Ver en Behance</a>
-                    </div>
-                    <div class="card-border"></div>
-                </article>
-                <article class="work-card" tabindex="0">
-                    <span class="card-index">02</span>
-                    <div class="card-body">
-                        <h3>Pixel Art · Bit Heroes</h3>
-                        <p>Diseño de personajes pixel art y exportación a motor de juego.</p>
-                        <a class="cta" href="https://www.behance.net/sabinalibertad" target="_blank" rel="noopener">Ver en Behance</a>
-                    </div>
-                    <div class="card-border"></div>
-                </article>
-                <article class="work-card" tabindex="0">
-                    <span class="card-index">03</span>
-                    <div class="card-body">
-                        <h3>Editorial Art · Alma de héroe</h3>
-                        <p>Ilustración editorial para el proyecto <em>Alma de héroe y corazón de rey</em>.</p>
-                        <a class="cta" href="https://www.behance.net/sabinalibertad" target="_blank" rel="noopener">Ver en Behance</a>
-                    </div>
-                    <div class="card-border"></div>
-                </article>
-                <article class="work-card" tabindex="0">
-                    <span class="card-index">04</span>
-                    <div class="card-body">
-                        <h3>Choose Your Own Adventure</h3>
-                        <p>Arte de desarrollo para narrativa interactiva.</p>
-                        <a class="cta" href="https://www.behance.net/sabinalibertad" target="_blank" rel="noopener">Ver en Behance</a>
-                    </div>
-                    <div class="card-border"></div>
-                </article>
-            </div>
-        </section>
-        <section id="contact" class="contact">
-            <div class="section-heading">
-                <h2>Contact<span class="accent">.</span></h2>
-                <span class="section-label">03</span>
-            </div>
-            <div class="contact-links">
-                <a class="contact-link" href="https://www.behance.net/sabinalibertad" target="_blank" rel="noopener">
-                    <span class="link-index">B</span>Behance
-                </a>
-                <a class="contact-link" href="https://sabinalibertad.carbonmade.com/" target="_blank" rel="noopener">
-                    <span class="link-index">C</span>Carbonmade
-                </a>
-                <a class="contact-link" href="https://www.instagram.com/sabinalibertad/" target="_blank" rel="noopener">
-                    <span class="link-index">I</span>Instagram
-                </a>
-                <a class="contact-link" href="https://ar.pinterest.com/sabinalibertad/" target="_blank" rel="noopener">
-                    <span class="link-index">P</span>Pinterest
-                </a>
-                <a class="contact-link" href="https://zonasismica.wordpress.com/ilustradores-de-cuyo/sabina-libertad-mangiavacchi/" target="_blank" rel="noopener">
-                    <span class="link-index">Z</span>Zona Sísmica
-                </a>
-            </div>
-            <p class="contact-cta">¿Listo para crear algo memorable? <a href="mailto:hello@sabinalibertad.art">hello@sabinalibertad.art</a></p>
-        </section>
-    </main>
-    <footer class="site-footer">
-        <span>© <span class="year">2026</span> Sabina Libertad Mangiavacchi.</span>
-        <span class="pixel-divider">::</span>
-        <a href="#top">Volver arriba ↑</a>
-    </footer>
-    <script src="js/main.js"></script>
+
+<div id="cursor"></div>
+<canvas id="pixel-canvas"></canvas>
+
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">SABINA<span>LIBERTAD</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Menu">&#9776;</button>
+  </div>
+</nav>
+
+<section id="hero" class="section hero">
+  <div class="hero-bg-wrap">
+    <div class="hero-bg"></div>
+  </div>
+  <div class="hero-fg-wrap">
+    <div class="hero-fg"></div>
+  </div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Game Artist & Illustrator</p>
+    <h1 class="hero-title">Sabina<br>Libertad</h1>
+    <p class="hero-sub">Crafting worlds through fantasy illustration, pixel art, and visual storytelling</p>
+    <a href="#portfolio" class="btn-magnetic" data-hover="Explore my work">
+      <span class="btn-text">Explore my work</span>
+    </a>
+  </div>
+  <div class="hero-scroll">Scroll</div>
+</section>
+
+<section id="about" class="section about">
+  <div class="about-watermark">
+    <svg viewBox="0 0 100 100" fill="none">
+      <path d="M50 5 L60 35 L92 35 L66 55 L76 88 L50 68 L24 88 L34 55 L8 35 L40 35 Z" stroke="currentColor" stroke-width="1.5"/>
+      <circle cx="50" cy="45" r="12" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M50 33 V57 M38 45 H62" stroke="currentColor" stroke-width="1.5"/>
+    </svg>
+  </div>
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image reveal">
+        <div class="about-frame">
+          <img src="assets/images/about.jpg" alt="Sabina Libertad">
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <h2>The Artist</h2>
+        <div class="about-divider"></div>
+        <div class="bio-text">
+          <p>I'm Sabina Libertad — a Game Artist and Illustrator born in Quito, raised in Mendoza, and currently crafting from Barcelona. For over 12 years I've been weaving fantasy worlds through illustration, pixel art, and concept design.</p>
+          <p>My work lives at the crossroads of dark fantasy and playful pixel: from traditional ink and watercolor to full 2D pipelines in Unity. I've contributed to projects like <em>Bit Heroes Quest</em>, trading card games, book covers, and indie RPGs — always chasing that spark where storytelling meets craft.</p>
+          <p>Whether leading art direction for a 3D Unity RPG or sketching druids by candlelight, I bring the same belief: every line should feel intentional. Every color, chosen.</p>
+        </div>
+        <div class="about-tags">
+          <span class="pill">Fantasy Illustration</span>
+          <span class="pill">Pixel Art</span>
+          <span class="pill">Concept Art</span>
+          <span class="pill">World-building</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio" class="section portfolio">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2>Portfolio</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="filter-bar reveal">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="fantasy">Fantasy</button>
+      <button class="filter-btn" data-filter="pixelart">Pixel Art</button>
+      <button class="filter-btn" data-filter="concept">Concept Art</button>
+      <button class="filter-btn" data-filter="traditional">Traditional</button>
+    </div>
+    <div class="gallery" id="gallery"></div>
+    <p class="gallery-loading" id="gallery-loading">Loading from ArtStation...</p>
+    <p class="gallery-error" id="gallery-error">Could not load projects. Please visit <a href="https://sabinalibertad.artstation.com" target="_blank" rel="noopener noreferrer">ArtStation</a> to see my work.</p>
+  </div>
+</section>
+
+<section id="experience" class="section experience">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2>Experience</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item reveal" data-side="left">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2014 — Present</div>
+          <h3>Freelance Game Artist</h3>
+          <p>Leading art direction and level design for a 3D Unity RPG. Producing game assets, GDDs, moodboards, narrative design, and playtesting across multiple client projects.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal" data-side="right">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2021 — 2024</div>
+          <h3>Pixel Artist & Concept Artist</h3>
+          <p>Odaclick Game Studio — Created pixel art concepts, assets, animations, and environments for Bit Heroes Quest (Steam & Play Store). Collaborated on narrative world-building.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal" data-side="left">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2019 — 2021</div>
+          <h3>Concept Artist</h3>
+          <p>SunSpear Games — Concept art and visual development for game projects.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal" data-side="right">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2017 — 2019</div>
+          <h3>Trading Card Game Artist</h3>
+          <p>SILVER COW STUDIO LTD — Illustrated trading card art for various TCG projects.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal" data-side="left">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2014 — 2017</div>
+          <h3>Game Artist</h3>
+          <p>OMG Entertainment, Mendoza — Created art for the trading card game INFERNO. One of my first industry roles, where I grew tremendously as a game artist.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="section skills">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2>Skills & Tools</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-item reveal" data-delay="0">
+        <div class="skill-icon">
+          <svg viewBox="0 0 40 40" fill="none"><path d="M20 4 L36 12 V28 L20 36 L4 28 V12 Z" stroke="currentColor" stroke-width="1.5"/><circle cx="20" cy="20" r="6" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <span class="skill-name">Pixel Art</span>
+      </div>
+      <div class="skill-item reveal" data-delay="1">
+        <div class="skill-icon">
+          <svg viewBox="0 0 40 40" fill="none"><path d="M20 4 L36 12 V28 L20 36 L4 28 V12 Z" stroke="currentColor" stroke-width="1.5"/><circle cx="20" cy="20" r="6" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <span class="skill-name">Concept Art</span>
+      </div>
+      <div class="skill-item reveal" data-delay="2">
+        <div class="skill-icon">
+          <svg viewBox="0 0 40 40" fill="none"><path d="M20 4 L36 12 V28 L20 36 L4 28 V12 Z" stroke="currentColor" stroke-width="1.5"/><circle cx="20" cy="20" r="6" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <span class="skill-name">Illustration</span>
+      </div>
+      <div class="skill-item reveal" data-delay="3">
+        <div class="skill-icon">
+          <svg viewBox="0 0 40 40" fill="none"><path d="M20 4 L36 12 V28 L20 36 L4 28 V12 Z" stroke="currentColor" stroke-width="1.5"/><circle cx="20" cy="20" r="6" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <span class="skill-name">Unity</span>
+      </div>
+      <div class="skill-item reveal" data-delay="4">
+        <div class="skill-icon">
+          <svg viewBox="0 0 40 40" fill="none"><path d="M20 4 L36 12 V28 L20 36 L4 28 V12 Z" stroke="currentColor" stroke-width="1.5"/><circle cx="20" cy="20" r="6" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <span class="skill-name">World-building</span>
+      </div>
+      <div class="skill-item reveal" data-delay="5">
+        <div class="skill-icon">
+          <svg viewBox="0 0 40 40" fill="none"><path d="M20 4 L36 12 V28 L20 36 L4 28 V12 Z" stroke="currentColor" stroke-width="1.5"/><circle cx="20" cy="20" r="6" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <span class="skill-name">Character Design</span>
+      </div>
+      <div class="skill-item reveal" data-delay="6">
+        <div class="skill-icon">
+          <svg viewBox="0 0 40 40" fill="none"><path d="M20 4 L36 12 V28 L20 36 L4 28 V12 Z" stroke="currentColor" stroke-width="1.5"/><circle cx="20" cy="20" r="6" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <span class="skill-name">GDD & Art Bible</span>
+      </div>
+      <div class="skill-item reveal" data-delay="7">
+        <div class="skill-icon">
+          <svg viewBox="0 0 40 40" fill="none"><path d="M20 4 L36 12 V28 L20 36 L4 28 V12 Z" stroke="currentColor" stroke-width="1.5"/><circle cx="20" cy="20" r="6" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <span class="skill-name">Traditional Media</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section contact">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2>Let's create something</h2>
+      <div class="section-divider"></div>
+    </div>
+    <p class="contact-text reveal">Available for freelance and full-time opportunities. If your project needs a touch of fantasy, pixel-perfect precision, or a world built from scratch — let's talk.</p>
+    <div class="contact-links reveal">
+      <a href="https://sabinalibertad.artstation.com/" target="_blank" rel="noopener noreferrer" class="contact-link">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7v10l10 5 10-5V7l-10-5z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/></svg>
+        ArtStation
+      </a>
+      <a href="https://www.behance.net/sabinalibertad" target="_blank" rel="noopener noreferrer" class="contact-link">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M8 9v6M16 9v6" stroke="currentColor" stroke-width="1.5"/></svg>
+        Behance
+      </a>
+      <a href="https://www.linkedin.com/in/sabina-mangiavacchi-53738488/" target="_blank" rel="noopener noreferrer" class="contact-link">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 11v5M8 8.5v.5M16 11v5M12 13v3M12 11v.5M16 11a3 3 0 00-3-3h-1a3 3 0 00-3 3" stroke="currentColor" stroke-width="1.5"/></svg>
+        LinkedIn
+      </a>
+      <a href="https://www.instagram.com/sabinalibertad/" target="_blank" rel="noopener noreferrer" class="contact-link">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="16" rx="4" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/><circle cx="17" cy="7" r="1" fill="currentColor"/></svg>
+        Instagram
+      </a>
+      <a href="https://ar.pinterest.com/sabinalibertad/" target="_blank" rel="noopener noreferrer" class="contact-link">
+        <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/><path d="M8 12c0-3 1.5-5 4-5s4 2 4 4.5C16 15 14 17 12 17c-1 0-2-.5-2-1.5" stroke="currentColor" stroke-width="1.5"/></svg>
+        Pinterest
+      </a>
+      <a href="https://www.deviantart.com/sabinalibertad" target="_blank" rel="noopener noreferrer" class="contact-link">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 2L8 6H4v4L2 12l2 2v4h4l4 4 4-4h4v-4l2-2-2-2V6h-4L12 2z" stroke="currentColor" stroke-width="1.5"/></svg>
+        DeviantArt
+      </a>
+    </div>
+    <p class="contact-email reveal">sabinalibertad@artstation.com</p>
+  </div>
+  <div class="contact-footer">
+    <p>&copy; 2026 Sabina Libertad. Crafted with darkness and gold.</p>
+  </div>
+</section>
+
+<div id="pixel-hotspot-indicator"></div>
+
+<div id="lightbox" class="lightbox">
+  <button class="lightbox-close" id="lightbox-close">&times;</button>
+  <button class="lightbox-arrow lightbox-prev" id="lightbox-prev">
+    <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+  </button>
+  <div class="lightbox-center">
+    <div class="lightbox-image-wrap">
+      <img class="lightbox-image" id="lightbox-image" src="" alt="">
+    </div>
+    <div class="lightbox-info">
+      <h3 class="lightbox-title" id="lightbox-title"></h3>
+      <span class="lightbox-category" id="lightbox-category"></span>
+      <p class="lightbox-desc" id="lightbox-desc"></p>
+      <div class="lightbox-footer">
+        <span class="lightbox-counter" id="lightbox-counter"></span>
+        <a class="lightbox-link" id="lightbox-link" href="#" target="_blank" rel="noopener noreferrer">View on ArtStation</a>
+      </div>
+    </div>
+  </div>
+  <button class="lightbox-arrow lightbox-next" id="lightbox-next">
+    <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+  </button>
+</div>
+
+<script id="projects-data" type="application/json">[{"title":"Mote Unit Concept art for Immortal, gates of pyre","link":"https://sabinalibertad.artstation.com/projects/x3L4a2","category":"concept","tags":[],"description":"A unit I designed for the real-time strategy game Immortal: Gates of Pyre.This piece includes early silhouette exploration, multiple detail iterations, and the final concept.I was responsible for the ","thumbnail":"https://cdnb.artstation.com/p/assets/images/images/088/538/599/large/sabina-illustrations-motefinal1-edit.jpg?1748534343","images":["https://cdnb.artstation.com/p/assets/images/images/088/538/599/large/sabina-illustrations-motefinal1-edit.jpg?1748534343","https://cdnb.artstation.com/p/assets/images/images/088/538/651/large/sabina-illustrations-linesmotevarianti.jpg?1748534438","https://cdnb.artstation.com/p/assets/images/images/088/538/665/large/sabina-illustrations-motebase1b.jpg?1748534445","https://cdnb.artstation.com/p/assets/images/images/088/538/673/large/sabina-illustrations-motesilh1.jpg?1748534465","https://cdna.artstation.com/p/assets/images/images/088/538/680/large/sabina-illustrations-motesilh2.jpg?1748534472"]},{"title":"Fear","link":"https://sabinalibertad.artstation.com/projects/yWnOx","category":"fantasy","tags":[],"description":"WIP Month of Fear","thumbnail":"https://cdna.artstation.com/p/assets/images/images/007/553/714/large/sabina-illustrations-wip-miedo.jpg?1506949140","images":["https://cdna.artstation.com/p/assets/images/images/007/553/714/large/sabina-illustrations-wip-miedo.jpg?1506949140"]},{"title":"Rosmely","link":"https://sabinalibertad.artstation.com/projects/6146x","category":"fantasy","tags":[],"description":"Illustration for Alma de Héroe y Corazón de Rey Artbook.","thumbnail":"https://cdnb.artstation.com/p/assets/images/images/007/553/135/large/sabina-illustrations-vampira-final-rgb-artstation.jpg?1506946637","images":["https://cdnb.artstation.com/p/assets/images/images/007/553/135/large/sabina-illustrations-vampira-final-rgb-artstation.jpg?1506946637"]},{"title":"Horns for Dragons","link":"https://sabinalibertad.artstation.com/projects/GWd1d","category":"concept","tags":[],"description":"Concept poster for \"Horns for Dragons\" Documentary","thumbnail":"https://cdnb.artstation.com/p/assets/images/images/006/141/757/large/sabina-illustrations-hornsfordragonseye-terminado-sin-tipografia.jpg?1496334146","images":["https://cdnb.artstation.com/p/assets/images/images/006/141/757/large/sabina-illustrations-hornsfordragonseye-terminado-sin-tipografia.jpg?1496334146"]},{"title":"Horror Book \"Ouija\"","link":"https://sabinalibertad.artstation.com/projects/mLmJZ","category":"fantasy","tags":[],"description":"Editorial IllustrationFor Pablo Alfaro","thumbnail":"https://cdna.artstation.com/p/assets/images/images/006/141/712/large/sabina-illustrations-ouija5.jpg?1496327150","images":["https://cdna.artstation.com/p/assets/images/images/006/141/712/large/sabina-illustrations-ouija5.jpg?1496327150"]},{"title":"Night Rituals","link":"https://sabinalibertad.artstation.com/projects/o1zgJ","category":"fantasy","tags":[],"description":"Personal Project","thumbnail":"https://cdna.artstation.com/p/assets/images/images/006/141/116/large/sabina-illustrations-17904205-10212714198035018-819421815604770773-n.jpg?1496324120","images":["https://cdna.artstation.com/p/assets/images/images/006/141/116/large/sabina-illustrations-17904205-10212714198035018-819421815604770773-n.jpg?1496324120"]},{"title":"Druid","link":"https://sabinalibertad.artstation.com/projects/8aPPR","category":"traditional","tags":[],"description":"Traditional sketch","thumbnail":"https://cdnb.artstation.com/p/assets/images/images/006/137/575/large/sabina-illustrations-wineb.jpg?1496292397","images":["https://cdnb.artstation.com/p/assets/images/images/006/137/575/large/sabina-illustrations-wineb.jpg?1496292397"]},{"title":"Dragon","link":"https://sabinalibertad.artstation.com/projects/g4VOE","category":"traditional","tags":[],"description":"Traditional, pencil illustration for Daniela Suarez ADHYCDR Artbook","thumbnail":"https://cdna.artstation.com/p/assets/images/images/006/137/528/large/sabina-illustrations-dragon-blanco-final-cmyk-con-firma.jpg?1496291782","images":["https://cdna.artstation.com/p/assets/images/images/006/137/528/large/sabina-illustrations-dragon-blanco-final-cmyk-con-firma.jpg?1496291782"]},{"title":"Mutation","link":"https://sabinalibertad.artstation.com/projects/EQZ2n","category":"fantasy","tags":[],"description":"Mutant Character for Enadrya","thumbnail":"https://cdna.artstation.com/p/assets/images/images/006/137/524/large/sabina-illustrations-final-abominacion-rgb.jpg?1496334380","images":["https://cdna.artstation.com/p/assets/images/images/006/137/524/large/sabina-illustrations-final-abominacion-rgb.jpg?1496334380"]},{"title":"Frozen ","link":"https://sabinalibertad.artstation.com/projects/K9g29","category":"fantasy","tags":[],"description":"","thumbnail":"https://cdnb.artstation.com/p/assets/images/images/006/137/499/large/sabina-illustrations-frozen.jpg?1496291330","images":["https://cdnb.artstation.com/p/assets/images/images/006/137/499/large/sabina-illustrations-frozen.jpg?1496291330"]},{"title":"Ligeia","link":"https://sabinalibertad.artstation.com/projects/PZgqn","category":"fantasy","tags":[],"description":"Inspired by \"Ligeia\" by Edgar Allan Poe","thumbnail":"https://cdna.artstation.com/p/assets/images/images/006/137/482/large/sabina-illustrations-ligeia-rb.jpg?1496291010","images":["https://cdna.artstation.com/p/assets/images/images/006/137/482/large/sabina-illustrations-ligeia-rb.jpg?1496291010"]},{"title":"Akhri","link":"https://sabinalibertad.artstation.com/projects/o1zQJ","category":"fantasy","tags":[],"description":"Akhri for Enadrya Card Game","thumbnail":"https://cdna.artstation.com/p/assets/images/images/006/137/472/large/sabina-illustrations-kripion-final.jpg?1496290734","images":["https://cdna.artstation.com/p/assets/images/images/006/137/472/large/sabina-illustrations-kripion-final.jpg?1496290734"]},{"title":"Akhri Enadrya","link":"https://sabinalibertad.artstation.com/projects/JWgPA","category":"fantasy","tags":[],"description":"For Enadrya Card Game","thumbnail":"https://cdnb.artstation.com/p/assets/images/images/006/137/449/large/sabina-illustrations-akhri-invadiendo-carjas-final.jpg?1496290430","images":["https://cdnb.artstation.com/p/assets/images/images/006/137/449/large/sabina-illustrations-akhri-invadiendo-carjas-final.jpg?1496290430"]},{"title":"Enadrya","link":"https://sabinalibertad.artstation.com/projects/ZZDJ8","category":"fantasy","tags":[],"description":"For Enadrya card game","thumbnail":"https://cdna.artstation.com/p/assets/images/images/006/137/424/large/sabina-illustrations-uviria-tropical-final.jpg?1496290252","images":["https://cdna.artstation.com/p/assets/images/images/006/137/424/large/sabina-illustrations-uviria-tropical-final.jpg?1496290252"]},{"title":"Garcitas Verdes","link":"https://sabinalibertad.artstation.com/projects/2zYde","category":"fantasy","tags":[],"description":"For \"Enadrya\" Card Game","thumbnail":"https://cdna.artstation.com/p/assets/images/images/006/137/402/large/sabina-illustrations-garcitas-verdes-final-rgb.jpg?1496290014","images":["https://cdna.artstation.com/p/assets/images/images/006/137/402/large/sabina-illustrations-garcitas-verdes-final-rgb.jpg?1496290014"]},{"title":"Elven Woods","link":"https://sabinalibertad.artstation.com/projects/WkJbv","category":"fantasy","tags":[],"description":"For \"Mìstica Y Guerra\" Card Game","thumbnail":"https://cdnb.artstation.com/p/assets/images/images/006/137/385/large/sabina-illustrations-bosqu-ergb.jpg?1496289755","images":["https://cdnb.artstation.com/p/assets/images/images/006/137/385/large/sabina-illustrations-bosqu-ergb.jpg?1496289755"]},{"title":"Artbook cover ADHYCDR","link":"https://sabinalibertad.artstation.com/projects/52PYO","category":"fantasy","tags":[],"description":"For Daniela Suarez","thumbnail":"https://cdna.artstation.com/p/assets/images/images/006/137/374/large/sabina-illustrations-taba-artbook-prueba-color-rgb.jpg?1496289496","images":["https://cdna.artstation.com/p/assets/images/images/006/137/374/large/sabina-illustrations-taba-artbook-prueba-color-rgb.jpg?1496289496"]},{"title":"Glahad","link":"https://sabinalibertad.artstation.com/projects/dBG9e","category":"fantasy","tags":[],"description":"For Daniela Suarez Artbook","thumbnail":"https://cdnb.artstation.com/p/assets/images/images/006/137/355/large/sabina-illustrations-rey-hielo-para-danny-final-rgb.jpg?1496357207","images":["https://cdnb.artstation.com/p/assets/images/images/006/137/355/large/sabina-illustrations-rey-hielo-para-danny-final-rgb.jpg?1496357207"]},{"title":"Alma de héroe y Corazón de Rey  Book cover \"El titiritero\"","link":"https://sabinalibertad.artstation.com/projects/o1z6J","category":"fantasy","tags":[],"description":"For Daniela Suarez","thumbnail":"https://cdnb.artstation.com/p/assets/images/images/006/137/333/large/sabina-illustrations-ultimo-titiritero-rgb.jpg?1496333360","images":["https://cdnb.artstation.com/p/assets/images/images/006/137/333/large/sabina-illustrations-ultimo-titiritero-rgb.jpg?1496333360"]},{"title":"Alma de Héroe y Corazón de Rey I hilos del destino","link":"https://sabinalibertad.artstation.com/projects/3kmao","category":"fantasy","tags":[],"description":"Book cover (Alma de héroe y corazón de rey) for Daniela Suarez \"Hilos del destino\"","thumbnail":"https://cdnb.artstation.com/p/assets/images/images/006/137/265/large/sabina-illustrations-portada-final-rgb.jpg?1496288757","images":["https://cdnb.artstation.com/p/assets/images/images/006/137/265/large/sabina-illustrations-portada-final-rgb.jpg?1496288757"]},{"title":"Terror","link":"https://sabinalibertad.artstation.com/projects/nlvWr","category":"fantasy","tags":[],"description":"","thumbnail":"https://cdnb.artstation.com/p/assets/images/images/006/137/143/large/sabina-illustrations-terror.jpg?1496287385","images":["https://cdnb.artstation.com/p/assets/images/images/006/137/143/large/sabina-illustrations-terror.jpg?1496287385"]},{"title":"Sythra","link":"https://sabinalibertad.artstation.com/projects/XEDWw","category":"fantasy","tags":[],"description":"Illustration for \"Mistica & Guerra\" the cardgame.","thumbnail":"https://cdna.artstation.com/p/assets/images/images/005/795/744/large/sabina-illustrations-epica-final-rgb.jpg?1493828128","images":["https://cdna.artstation.com/p/assets/images/images/005/795/744/large/sabina-illustrations-epica-final-rgb.jpg?1493828128","https://cdna.artstation.com/p/assets/images/images/005/795/836/large/sabina-illustrations-epica1-byn3.jpg?1493828381","https://cdnb.artstation.com/p/assets/images/images/005/795/845/large/sabina-illustrations-epica1-byn.jpg?1493828395","https://cdna.artstation.com/p/assets/images/images/005/795/846/large/sabina-illustrations-epica1-byn1.jpg?1493828410","https://cdnb.artstation.com/p/assets/images/images/005/795/853/large/sabina-illustrations-epica1-byn2.jpg?1493828419"]},{"title":"Druid","link":"https://sabinalibertad.artstation.com/projects/kRaXA","category":"fantasy","tags":[],"description":"Personal work","thumbnail":"https://cdnb.artstation.com/p/assets/images/images/005/795/601/large/sabina-illustrations-druid-of-light-final3.jpg?1493827396","images":["https://cdnb.artstation.com/p/assets/images/images/005/795/601/large/sabina-illustrations-druid-of-light-final3.jpg?1493827396"]}]</script>
+
+<button id="back-to-top" class="back-to-top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24"><path d="M18 15l-6-6-6 6" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+</button>
+
+<script src="script.js"></script>
 </body>
 </html>
