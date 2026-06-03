@@ -379,6 +379,8 @@ button{border:none;background:none;cursor:none;font-family:inherit;color:inherit
    RESPONSIVE
    ============================================ */
 @media(max-width:768px){
+  #cursor{display:none;}
+  body{cursor:auto;}
   .nav-links{position:fixed;top:var(--nav-height);left:0;width:100%;flex-direction:column;
     background:rgba(11,11,11,0.98);padding:2rem;gap:1.5rem;transform:translateY(-100%);opacity:0;
     transition:all 0.4s var(--ease);pointer-events:none;}
